@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>vcpkg-2025</id>
+    <version>2025.1200.0</version>
+    <title>vcpkg - C++ Package Manager</title>
+    <authors>Microsoft</authors>
+    <owners>YourName</owners>
+    <licenseUrl>https://github.com/microsoft/vcpkg/blob/master/LICENSE.txt</licenseUrl>
+    <projectUrl>https://github.com/microsoft/vcpkg</projectUrl>
+	<iconUrl>https://avatars.githubusercontent.com/u/6154722</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>
+vcpkg is a free C/C++ package manager for acquiring and managing libraries. 
+
+This package will:
+- Clone the vcpkg repository to C:\vcpkg
+- Run bootstrap-vcpkg.bat to build vcpkg.exe
+- Add vcpkg to system PATH
+- Set VCPKG_ROOT environment variable
+- Automatically integrate with Visual Studio
+- Configure default triplet to x64-windows
+- Create desktop shortcut for quick access
+
+After installation, you can immediately use vcpkg commands from any terminal.
+    </description>
+    <summary>C/C++ Library Manager with automatic Visual Studio integration</summary>
+    <releaseNotes>
+- Updated to vcpkg 2025.12.12
+- Automatic bootstrap of vcpkg.exe
+- Visual Studio integration enabled by default
+- Environment variables configured automatically
+- Desktop shortcut created
+- Default triplet set to x64-windows
+    </releaseNotes>
+    <tags>vcpkg c++ cpp package-manager libraries visual-studio cmake admin</tags>
+	<projectSourceUrl>https://github.com/microsoft/vcpkg</projectSourceUrl>
+    <packageSourceUrl>https://github.com/mixstyle1995/chocolatey-vcpkg</packageSourceUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
